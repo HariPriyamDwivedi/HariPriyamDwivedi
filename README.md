@@ -18,8 +18,11 @@ That code belongs to the company, so it isn't here. What's here is my own work.
 ### What I work with
 
 **AI:** Google ADK, multi-agent orchestration, RAG, MCP, A2A, tool calling, structured outputs
+
 **Backend:** Python, FastAPI, PostgreSQL, MongoDB, Qdrant, WebSockets, OAuth 2.0
+
 **Infra:** Docker, AWS (EC2, S3), GCP
+
 **Frontend:** React
 
 ### Background
@@ -29,4 +32,5 @@ B.Tech in Data Science and AI from IIIT Dharwad (2024). Before that role: a Pyth
 ### Get in touch
 
 Open to AI engineer and forward deployed engineer roles, remote or on-site in India.
+
 [LinkedIn](https://www.linkedin.com/in/hari-priyam-dwivedi/)
