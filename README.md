@@ -2,7 +2,7 @@
 
 I'm an AI engineer. I build LLM apps that run in production: multi-agent systems, RAG over company documents, and the tools agents use to act in email and calendars.
 
-Most recently I was an AI Engineer at Pansophic Technologies (Sep 2025 – Nov 2026), where I was a core contributor to Allyra, an enterprise multi-agent platform built on Google ADK. Over 600 commits across 24 microservices, including:
+In my most recent role as an AI Engineer (Sep 2025 – Nov 2026), I was a core contributor to an enterprise multi-agent platform built on Google ADK. Over 600 commits across 24 microservices, including:
 
 - a RAG layer with per-account knowledge bases, document ingestion and Qdrant retrieval
 - agents for email, scheduling and recruiting, with OAuth across Gmail, Outlook and Google/Microsoft/iCloud calendars
@@ -24,7 +24,7 @@ That code belongs to the company, so it isn't here. What's here is my own work.
 
 ### Background
 
-B.Tech in Data Science and AI from IIIT Dharwad (2024). Before Pansophic: backend internship at Bluestock Fintech and NLP internship at DSAI4India.
+B.Tech in Data Science and AI from IIIT Dharwad (2024). Before that role: a Python backend internship at a fintech company and an NLP internship building semantic search and chatbots.
 
 ### Get in touch
 
