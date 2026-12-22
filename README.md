@@ -13,7 +13,7 @@ That code belongs to the company, so it isn't here. What's here is my own work.
 
 ### Featured project
 
-**[Trip Concierge](https://github.com/HariPriyamDwivedi/trip-concierge)**: a multi-agent trip-planning assistant. A coordinator agent hands work to guide, budget and planner agents. It uses an MCP server for tools, an A2A budget service, and agentic RAG over uploaded files and the web. FastAPI backend, React frontend, Postgres, OAuth, Docker Compose, and a test suite.
+**[Trip Concierge](https://github.com/HariPriyamDwivedi/trip-concierge)**: a trip-planning assistant on Google ADK. The web app runs one agent with about ten tools and agentic RAG over uploaded files and the web. The repo also has a multi-agent version you run from the command line (a coordinator with guide, budget and planner agents), plus an MCP server and an A2A budget service. FastAPI backend, React frontend, Postgres, OAuth, Docker Compose, and a test suite.
 
 ### What I work with
 
