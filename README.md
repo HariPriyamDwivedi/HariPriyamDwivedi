@@ -15,11 +15,11 @@ That code belongs to the company, so it isn't here. What's here is my own work.
 
 **[Trip Concierge](https://github.com/HariPriyamDwivedi/trip-concierge)**: a trip-planning assistant on Google ADK. The web app runs one agent with about ten tools and agentic RAG over uploaded files and the web. The repo also has a multi-agent version you run from the command line (a coordinator with guide, budget and planner agents), plus an MCP server and an A2A budget service. FastAPI backend, React frontend, Postgres, OAuth, Docker Compose, and a test suite.
 
-**[Governed support agent](https://github.com/HariPriyamDwivedi/governed-support-agent)** (in progress): a customer-support agent on LangGraph that answers from policy documents, retries when retrieval is weak, and pauses for a manager before large refunds. Every model call goes through LiteLLM, routed by job (a small model for classify and rewrite, a bigger one for the answer) with fallback, and is logged with tokens, latency and cost. It runs fully offline on a fake model, so all its tests run free. Guardrails, PII redaction, an audit log and evals are next.
+**[Governed support agent](https://github.com/HariPriyamDwivedi/governed-support-agent)** (in progress): a customer-support agent on LangGraph for a fictional Indian store. It finds answers with hybrid search (keyword + Chroma vector search, merged by reciprocal rank fusion) plus an ontology of the store's policies, so a Gold member asking to return vegetables gets the no-returns rule for perishables, with the rule path cited. It looks up the customer's order, opens tickets, and pauses for a manager before large refunds. Every model call goes through LiteLLM, routed by job with fallback and logged with cost. It runs fully offline, so its 61 tests are free. Guardrails, PII redaction, an audit log and evals are next.
 
 ### What I work with
 
-**AI:** Google ADK, LangGraph, LangChain, LiteLLM, multi-agent orchestration, RAG, MCP, A2A, tool calling, structured outputs
+**AI:** Google ADK, LangGraph, LangChain, LiteLLM, multi-agent orchestration, RAG (hybrid search, ontology-based retrieval), MCP, A2A, tool calling, structured outputs
 
 **Backend:** Python, FastAPI, PostgreSQL, MongoDB, Qdrant, WebSockets, OAuth 2.0
 
