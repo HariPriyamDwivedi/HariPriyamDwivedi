@@ -2,12 +2,13 @@
 
 I'm an AI engineer. I build LLM apps that run in production: multi-agent systems, RAG over company documents, and the tools agents use to act in email and calendars.
 
-In my most recent role as an AI Engineer, I was a core contributor to an enterprise multi-agent platform built on Google ADK. Over 600 commits across 24 microservices, including:
+In my last role, I built specialist agents for an enterprise multi-agent platform on Google ADK:
 
-- a RAG layer with per-account knowledge bases, document ingestion and Qdrant retrieval
-- agents for email, scheduling and recruiting, with OAuth across Gmail, Outlook and Google/Microsoft/iCloud calendars
-- MCP servers for email and calendar tools, and A2A protocol work between agents
-- Docker deployments on AWS EC2 and GCP
+- **Safe email sending.** The agent could treat "send an email to Bob" as permission to send. I built a check in code so nothing goes out until the user has seen the draft and approved it in a later message.
+- **Reliable reminders.** I built delivery across the web portal, email and WhatsApp, with retries, crash recovery and safeguards against duplicates. I tested the agent with 142 cases, each of which had to pass three times in a row.
+- **Email and calendar connectors.** I built MCP servers for Gmail, Microsoft 365 and Google Calendar, so other AI tools can use them.
+
+I also worked on RAG with per-account knowledge bases (Qdrant), scheduling and recruiting agents, A2A communication between agents, and Docker deployments on AWS EC2 and GCP.
 
 That code belongs to the company, so it isn't here. What's here is my own work.
 
